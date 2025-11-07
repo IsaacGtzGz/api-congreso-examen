@@ -1,0 +1,49 @@
+{
+  "participantes": [
+    {
+      "id": "1",
+      "nombre": "Juliana",
+      "apellidos": "Rubio",
+      "email": "juliana.rubio@example.com",
+      "twitter": "@JRubie",
+      "ocupacion": "Desarrolladora de Software",
+      "avatar": "https://reqres.in/img/faces/4-image.jpg"
+    },
+    {
+      "id": "2",
+      "nombre": "Raúl",
+      "apellidos": "Medina",
+      "email": "raul.medina@example.com",
+      "twitter": "@RaulMedina",
+      "ocupacion": "Ingeniero Front-End",
+      "avatar": "https://reqres.in/img/faces/5-image.jpg"
+    },
+    {
+      "id": "3",
+      "nombre": "Carina",
+      "apellidos": "Andrade",
+      "email": "carina.andrade@example.com",
+      "twitter": "@CAndrade",
+      "ocupacion": "Desarrollador Web Full Stack",
+      "avatar": "https://reqres.in/img/faces/6-image.jpg"
+    },
+    {
+      "id": "fb782414-d11a-4ee7-b1c9-e8589a89bb2d",
+      "nombre": "Angel",
+      "apellidos": "Nava",
+      "email": "angel@gmail.com",
+      "twitter": "Nava012",
+      "ocupacion": "Developer",
+      "avatar": "https://reqres.in/img/faces/7-image.jpg"
+    },
+    {
+      "id": "125bd1d3-355c-428b-b337-dc13a0d4e6da",
+      "nombre": "Isaac",
+      "apellidos": "gtz",
+      "email": "isaac@gmail.com",
+      "twitter": "isaacgtz",
+      "ocupacion": "Daveloper",
+      "avatar": "https://reqres.in/img/faces/8-image.jpg"
+    }
+  ]
+}
