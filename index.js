@@ -33,34 +33,25 @@ const writeDB = async (data) => {
     }
 };
 
-// --- 1. NUEVA FUNCIÓN HELPER PARA QUITAR ACENTOS ---
 const normalizeText = (text) => {
     return text
         .toLowerCase()
-        .normalize("NFD") // Separa acentos (ej. 'á' -> 'a' + '´')
-        .replace(/[\u0300-\u036f]/g, ""); // Quita los caracteres de acento
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "");
 };
 
-// --- ================================== ---
-// --- ENDPOINTS DEL EXAMEN ---
-// --- ================================== ---
-
-// --- 2. ENDPOINT /api/listado (CORREGIDO) ---
 app.get('/api/listado', async (req, res) => {
     console.log('GET /api/listado (Listado y Búsqueda)');
     const { q } = req.query;
     const db = await readDB();
 
     if (q) {
-        // Normalizamos la búsqueda (ej. "raul")
         const busqueda = normalizeText(q.toString());
 
         const filtrados = db.participantes.filter(p => {
-            // Normalizamos los datos de la "DB" (ej. "raúl" -> "raul")
             const nombre = normalizeText(p.nombre);
             const apellidos = normalizeText(p.apellidos);
 
-            // Comparamos texto normalizado con texto normalizado
             return nombre.includes(busqueda) || apellidos.includes(busqueda);
         });
         res.json(filtrados);
@@ -69,7 +60,6 @@ app.get('/api/listado', async (req, res) => {
     }
 });
 
-// (El resto de tus endpoints están perfectos, los dejamos igual)
 app.get('/api/participante/:id', async (req, res) => {
     console.log(`GET /api/participante/${req.params.id}`);
     const { id } = req.params;
